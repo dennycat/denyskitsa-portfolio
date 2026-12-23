@@ -339,3 +339,13 @@ blockquote {
   .player { grid-template-columns: 1fr; }
   .player .side { height: 330px; }
 }
+
+/* Responsive rules that must come after the base rules above. */
+@media (max-width: 1000px) { .grid-3 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 620px) {
+  .grid-3 { grid-template-columns: 1fr; }
+  .traits { grid-template-columns: 1fr; }
+  .traits dt { border-bottom: 0; padding-bottom: 0; }
+  .frame { padding: 20px; }
+  .how { padding: 18px; }
+}
