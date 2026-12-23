@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Denys Kitsa — Unity Developer · VFX & Animation</title>
+  <meta name="description" content="Denys Kitsa, Unity developer and VFX artist with 10 years in mobile games. 50+ projects, including Hello Kitty, Miraculous Ladybug, Masha and the Bear and Three Cats.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;500;700;900&family=IBM+Plex+Mono:wght@400&family=Orbitron:wght@500;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="stars"></canvas>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <header class="nav" id="nav">
+    <a class="brand" href="#top">Denys <b>Kitsa</b></a>
+    <div class="lang" id="lang">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="uk">UA</button>
+      <button data-lang="pl">PL</button>
+    </div>
+    <button class="burger" id="burger" aria-label="Menu"><i></i><i></i><i></i></button>
+    <nav id="menu">
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#skills" data-i18n="nav.skills">Skills</a>
+      <a href="#results" data-i18n="nav.results">Results</a>
+      <a href="#experience" data-i18n="nav.experience">Experience</a>
+      <a class="btn btn-small" href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="top">
+    <div class="flash" id="flash"></div>
+    <div class="hero-content">
+      <p class="tag" data-i18n="hero.tag">// PROFILE LOADED · 10 YEARS IN MOBILE GAMES</p>
+      <h1 class="name">Denys Kitsa</h1>
+      <p class="role" data-i18n="hero.role">Unity Developer · VFX &amp; Animation</p>
+      <p class="lead" data-i18n="hero.sub">Unity developer and VFX artist. 50+ projects, including licensed games: Hello Kitty, Miraculous Ladybug, Masha and the Bear, Three Cats.</p>
+      <div class="actions">
+        <a class="btn" href="#skills" data-i18n="hero.skills">See skills</a>
+        <a class="btn btn-ghost" href="#contact" data-i18n="hero.contact">Get in touch</a>
+      </div>
+    </div>
+    <div class="hud hud-left" data-i18n="hud.left">BASE: USTKA, PL<br>STUDIO: PSV GAME STUDIO<br>ENGINE: UNITY</div>
+    <div class="hud hud-right" data-i18n="hud.right">VFX: ONLINE<br>ANIMATION: ONLINE<br>STATUS: OPEN TO OFFERS</div>
+    <a class="scroll" href="#about" aria-label="Scroll down"><span></span></a>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="section" id="about">
+    <div class="wrap split">
+      <div class="reveal">
+        <p class="eyebrow" data-i18n="about.eyebrow">01 / About</p>
+        <h2 data-i18n="about.title">Gameplay that looks alive</h2>
+        <p data-i18n="about.p1">I have worked in mobile game development for ten years: I write the mechanics in Unity and C#, then add the effects, animation and polish that make a game feel good to play.</p>
+        <p data-i18n="about.p2">I started with Flash, moved to Unity in 2016 and have worked remotely with PSV Game Studio ever since. Over the years I have been a programmer, an animator, a VFX artist and a motion designer for game ads.</p>
+      </div>
+      <div class="frame reveal">
+        <span class="frame-label" data-i18n="about.label">REC · PROFILE 01</span>
+        <dl class="traits">
+          <dt data-i18n="f.k1">Location</dt><dd data-i18n="f.v1">Ustka, Poland (remote)</dd>
+          <dt data-i18n="f.k2">Studio</dt><dd data-i18n="f.v2">PSV Game Studio · 2016 — now</dd>
+          <dt data-i18n="f.k3">Focus</dt><dd data-i18n="f.v3">Unity, C#, VFX, Spine animation</dd>
+          <dt data-i18n="f.k4">Education</dt><dd data-i18n="f.v4">Computer engineering, Kherson National Technical University</dd>
+          <dt data-i18n="f.k5">Languages</dt><dd data-i18n="f.v5">Ukrainian (native) · Russian (fluent) · Polish (≈B1) · English (A2)</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS ===================== -->
+  <section class="section" id="skills">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow" data-i18n="skills.eyebrow">02 / Skills</p>
+        <h2 data-i18n="skills.title">What I do</h2>
+      </div>
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <span class="num">01</span>
+          <h3 data-i18n="s1.title">Unity &amp; code</h3>
+          <ul>
+            <li data-i18n="s1.a"><b>Unity</b>, 10 years: gameplay, UI, characters and scenes, ready prefabs</li>
+            <li data-i18n="s1.b"><b>C#</b>: mechanics, character control, game AI, customization, shop, cut-scenes (DOTween, Timeline)</li>
+            <li data-i18n="s1.c"><b>Git</b> every day: SourceTree, Fork, GitHub</li>
+          </ul>
+        </article>
+        <article class="card reveal">
+          <span class="num">02</span>
+          <h3 data-i18n="s2.title">VFX</h3>
+          <ul>
+            <li data-i18n="s2.a"><b>Particle System</b>, 10 years: explosions, fire, magic, UI effects, optimized for mobile</li>
+            <li data-i18n="s2.b"><b>Shader Graph</b>: material effects (URP, Built-in) driven from code</li>
+            <li data-i18n="s2.c"><b>VFX Graph</b>: learning</li>
+          </ul>
+        </article>
+        <article class="card reveal">
+          <span class="num">03</span>
+          <h3 data-i18n="s3.title">Animation</h3>
+          <ul>
+            <li data-i18n="s3.a"><b>Spine</b>, 5 years: character from PSD, rig, meshes, physics, Unity integration</li>
+            <li data-i18n="s3.b"><b>Unity Animator</b>: state machines, Blend Trees, Animation Events</li>
+            <li data-i18n="s3.c"><b>After Effects</b>, 3 years: game ads, storyboards for VFX</li>
+          </ul>
+        </article>
+        <article class="card reveal">
+          <span class="num">04</span>
+          <h3 data-i18n="s4.title">Graphics &amp; 3D</h3>
+          <ul>
+            <li data-i18n="s4.a"><b>Photoshop</b>: UI design, VFX textures, PSD prep for Spine</li>
+            <li data-i18n="s4.b"><b>Blender</b>: modeling, rig fixes, animation transfer, FBX export</li>
+            <li data-i18n="s4.c"><b>3ds Max</b>: modeling, UV unwrap, sequence rendering</li>
+            <li data-i18n="s4.d"><b>Figma</b>: working from layouts</li>
+          </ul>
+        </article>
+        <article class="card reveal">
+          <span class="num">05</span>
+          <h3 data-i18n="s5.title">Sound</h3>
+          <ul>
+            <li data-i18n="s5.a"><b>FL Studio</b>: SFX, music, voice-over editing for games and ads</li>
+          </ul>
+        </article>
+        <article class="card reveal">
+          <span class="num">06</span>
+          <h3 data-i18n="s6.title">Studio role</h3>
+          <ul>
+            <li data-i18n="s6.a">Main VFX specialist of the studio: effect packs for different teams</li>
+            <li data-i18n="s6.b">Works solo or in a team, remotely</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== RESULTS ===================== -->
+  <section class="section" id="results">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow" data-i18n="res.eyebrow">03 / Results</p>
+        <h2 data-i18n="res.title">In numbers</h2>
+      </div>
+      <div class="stats reveal">
+        <div><b>10</b><span data-i18n="res.s1">years in mobile games</span></div>
+        <div><b>50+</b><span data-i18n="res.s2">projects</span></div>
+        <div><b>1M+</b><span data-i18n="res.s3">downloads of my first Unity game, built in 3 months from zero</span></div>
+        <div><b>×2–3</b><span data-i18n="res.s4">game revenue after the ad I produced</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EXPERIENCE ===================== -->
+  <section class="section" id="experience">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow" data-i18n="exp.eyebrow">04 / Experience</p>
+        <h2 data-i18n="exp.title">Mission log</h2>
+      </div>
+      <!-- New entry = copy one <li> -->
+      <ol class="log">
+        <li class="reveal"><time data-i18n="e1.date">2024 — NOW</time><h3 data-i18n="e1.title">Unity developer, VFX</h3><p class="role-line">PSV Game Studio</p><p data-i18n="e1.text">Back to Unity. Gameplay, UI and effects, and effect packs used by other teams in the studio.</p></li>
+        <li class="reveal"><time data-i18n="e2.date">2021 — 2024</time><h3 data-i18n="e2.title">Motion designer, game ads</h3><p class="role-line">PSV Game Studio</p><p data-i18n="e2.text">Ad videos for mobile games in After Effects. One of the ads raised the revenue of its game 2–3 times.</p></li>
+        <li class="reveal"><time data-i18n="e3.date">2016 — 2021</time><h3 data-i18n="e3.title">Unity programmer, animator, VFX</h3><p class="role-line">PSV Game Studio</p><p data-i18n="e3.text">Three Cats: Pirate Treasures, the whole game on my own: 100+ levels, customization system, shop.</p></li>
+        <li class="reveal"><time data-i18n="e4.date">2008 — 2016</time><h3 data-i18n="e4.title">Freelance</h3><p class="role-line">Flash</p><p data-i18n="e4.text">Flash animation, banners and my own games.</p></li>
+        <li class="reveal"><time data-i18n="e5.date">2006 — 2008</time><h3 data-i18n="e5.title">Flash developer</h3><p class="role-line">TEMOGAM</p><p data-i18n="e5.text">The start of the road in game development.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="section cta" id="contact">
+    <div class="wrap reveal">
+      <p class="eyebrow" data-i18n="cta.eyebrow">05 / Transmission</p>
+      <h2 data-i18n="cta.title">Let’s make something</h2>
+      <p data-i18n="cta.text">Open to Unity and VFX roles in Poland and remote.</p>
+      <div class="actions">
+        <a class="btn" href="mailto:dennycat17@gmail.com">Email</a>
+        <a class="btn" href="https://github.com/dennycat" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span>© 2026 Denys Kitsa</span>
+    <span data-i18n="footer.end">// END OF TRANSMISSION</span>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
