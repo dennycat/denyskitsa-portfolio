@@ -24,6 +24,7 @@
     <button class="burger" id="burger" aria-label="Menu"><i></i><i></i><i></i></button>
     <nav id="menu">
       <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#motion" data-i18n="nav.motion">Motion design</a>
       <a href="#skills" data-i18n="nav.skills">Skills</a>
       <a href="#results" data-i18n="nav.results">Results</a>
       <a href="#experience" data-i18n="nav.experience">Experience</a>
@@ -71,11 +72,47 @@
     </div>
   </section>
 
+  <!-- ===================== MOTION DESIGN ===================== -->
+  <!-- New video: copy one <li> in the playlist and one <div class="how"> under the screen (same order), then add the mp4 to assets/video/motion/. -->
+  <section class="section" id="motion">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow" data-i18n="motion.eyebrow">02 / Motion design</p>
+        <h2 data-i18n="motion.title">Ads for mobile games</h2>
+        <p class="note" data-i18n="motion.note">Promo videos made in After Effects, with a short note on how each one was built.</p>
+      </div>
+      <div class="player single reveal" id="mdPlayer">
+        <div class="main">
+          <div class="stage paused" id="mdStage">
+            <video id="mdVideo" controls playsinline preload="metadata" poster="assets/img/motion/lady-bug-color-by-number.jpg" src="assets/video/motion/lady-bug-color-by-number.mp4"></video>
+            <button class="bigplay" id="mdBigPlay" type="button" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a.6.6 0 0 0 .9.5l11-6.8a.6.6 0 0 0 0-1l-11-6.8a.6.6 0 0 0-.9.5z"/></svg></button>
+            <span class="nextlabel" id="mdNextLabel" data-i18n="md.next">PLAY NEXT VIDEO</span>
+          </div>
+          <div id="mdHow">
+            <div class="how">
+              <span class="how-k" data-i18n="md.how">How I made it</span>
+              <h3 data-i18n="md1.title">Miraculous Ladybug: Color by Number</h3>
+              <p data-i18n="md1.text">[Description: how I made this video. To be written.]</p>
+            </div>
+          </div>
+        </div>
+        <div class="side">
+          <ol class="playlist" id="mdList">
+            <li><button class="clip active" type="button" data-src="assets/video/motion/lady-bug-color-by-number.mp4" data-poster="assets/img/motion/lady-bug-color-by-number.jpg">
+              <img src="assets/img/motion/lady-bug-color-by-number.jpg" alt="" width="320" height="180" loading="lazy">
+              <span class="meta"><strong data-i18n="md1.short">Ladybug: Color by Number</strong></span>
+            </button></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ===================== SKILLS ===================== -->
   <section class="section" id="skills">
     <div class="wrap">
       <div class="head reveal">
-        <p class="eyebrow" data-i18n="skills.eyebrow">02 / Skills</p>
+        <p class="eyebrow" data-i18n="skills.eyebrow">03 / Skills</p>
         <h2 data-i18n="skills.title">What I do</h2>
       </div>
       <div class="grid grid-3">
@@ -139,7 +176,7 @@
   <section class="section" id="results">
     <div class="wrap">
       <div class="head reveal">
-        <p class="eyebrow" data-i18n="res.eyebrow">03 / Results</p>
+        <p class="eyebrow" data-i18n="res.eyebrow">04 / Results</p>
         <h2 data-i18n="res.title">In numbers</h2>
       </div>
       <div class="stats reveal">
@@ -155,7 +192,7 @@
   <section class="section" id="experience">
     <div class="wrap">
       <div class="head reveal">
-        <p class="eyebrow" data-i18n="exp.eyebrow">04 / Experience</p>
+        <p class="eyebrow" data-i18n="exp.eyebrow">05 / Experience</p>
         <h2 data-i18n="exp.title">Mission log</h2>
       </div>
       <!-- New entry = copy one <li> -->
@@ -172,7 +209,7 @@
   <!-- ===================== CONTACT ===================== -->
   <section class="section cta" id="contact">
     <div class="wrap reveal">
-      <p class="eyebrow" data-i18n="cta.eyebrow">05 / Transmission</p>
+      <p class="eyebrow" data-i18n="cta.eyebrow">06 / Transmission</p>
       <h2 data-i18n="cta.title">Let’s make something</h2>
       <p data-i18n="cta.text">Open to Unity and VFX roles in Poland and remote.</p>
       <div class="actions">

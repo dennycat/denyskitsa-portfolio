@@ -71,3 +71,40 @@ addEventListener('resize', resize);
 resize();
 if (!calm) requestAnimationFrame(draw);
 
+
+// Motion player. Videos never chain on their own: when one ends, the next is loaded and waits behind the big Play button.
+(() => {
+  const video = document.getElementById('mdVideo');
+  const stage = document.getElementById('mdStage');
+  const list = document.getElementById('mdList');
+  if (!video || !list) return;
+  const clips = [...list.querySelectorAll('.clip')];
+  const notes = [...document.querySelectorAll('#mdHow .how')];
+  document.getElementById('mdPlayer').classList.toggle('single', clips.length < 2);
+  let index = 0;
+  function show(i, play) {
+    index = (i + clips.length) % clips.length;
+    stage.classList.remove('next');
+    clips.forEach((c, n) => c.classList.toggle('active', n === index));
+    notes.forEach((d, n) => { d.hidden = n !== index; });
+    const c = clips[index];
+    video.poster = c.dataset.poster;
+    video.src = c.dataset.src;
+    video.load();
+    if (play) video.play().catch(() => {});
+  }
+  clips.forEach((c, n) => c.addEventListener('click', () => {
+    if (n === index) { video.paused ? video.play().catch(() => {}) : video.pause(); }
+    else show(n, true);
+  }));
+  document.getElementById('mdBigPlay').addEventListener('click', () => video.play().catch(() => {}));
+  document.getElementById('mdNextLabel').addEventListener('click', () => video.play().catch(() => {}));
+  const sync = () => stage.classList.toggle('paused', video.paused);
+  ['play', 'playing', 'pause', 'emptied', 'loadstart'].forEach(e => video.addEventListener(e, sync));
+  video.addEventListener('ended', () => {
+    if (clips.length < 2) { video.currentTime = 0; return; }
+    show(index + 1, false); stage.classList.add('next');
+  });
+  video.addEventListener('play', () => stage.classList.remove('next'));
+  sync();
+})();
