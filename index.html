@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;500;700;900&family=IBM+Plex+Mono:wght@400&family=Orbitron:wght@500;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261227o">
+  <link rel="stylesheet" href="css/style.css?v=20261227p">
 </head>
 <body>
   <div class="city" aria-hidden="true"></div>
@@ -105,10 +105,34 @@
         <div class="acc-body" id="panel-ai-games"><div class="acc-clip"><div class="acc-inner">
           <p class="acc-desc" data-i18n="sk1.desc">Description will be added soon.</p>
           <div class="player single">
-            <div class="main">
-              <div class="stage empty"><p data-i18n="sk.empty">Portfolio videos for this category will appear here.</p></div>
-              <div class="hows"></div>
-            </div>
+              <div class="main">
+                <div class="stage paused">
+                  <video controls playsinline preload="metadata" poster="assets/img/ai-games/space-zone-part-01.webp" src="assets/video/ai-games/space-zone-part-01.mp4"></video>
+                  <button class="bigplay" type="button" aria-label="Play"><svg viewBox="0.6 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a.6.6 0 0 0 .9.5l11-6.8a.6.6 0 0 0 0-1l-11-6.8a.6.6 0 0 0-.9.5z"/></svg></button>
+                </div>
+                <div class="hows">
+                  <div class="how">
+                    <span class="how-k" data-i18n="md.how">How I made it</span>
+                    <h3 data-i18n="ai1.title">SPACE ZONE: Part 1</h3>
+                  </div>
+                  <div class="how" hidden>
+                    <span class="how-k" data-i18n="md.how">How I made it</span>
+                    <h3 data-i18n="ai2.title">SPACE ZONE: Part 2</h3>
+                  </div>
+                </div>
+              </div>
+              <div class="side">
+                <ol class="playlist">
+                  <li><button class="clip active" type="button" data-src="assets/video/ai-games/space-zone-part-01.mp4" data-poster="assets/img/ai-games/space-zone-part-01.webp">
+                    <img src="assets/img/ai-games/space-zone-thumb-01.webp" alt="" width="320" height="180" loading="lazy">
+                    <span class="meta"><strong data-i18n="ai1.short">SPACE ZONE: Part 1</strong></span>
+                  </button></li>
+                  <li><button class="clip" type="button" data-src="assets/video/ai-games/space-zone-part-02.mp4" data-poster="assets/img/ai-games/space-zone-part-02.webp">
+                    <img src="assets/img/ai-games/space-zone-thumb-02.webp" alt="" width="320" height="180" loading="lazy">
+                    <span class="meta"><strong data-i18n="ai2.short">SPACE ZONE: Part 2</strong></span>
+                  </button></li>
+                </ol>
+              </div>
           </div>
         </div></div></div>
       </div>
@@ -458,7 +482,7 @@
     <span data-i18n="footer.end">// END OF TRANSMISSION</span>
   </footer>
 
-  <script src="js/i18n.js?v=20261227o"></script>
-  <script src="js/main.js?v=20261227o"></script>
+  <script src="js/i18n.js?v=20261227p"></script>
+  <script src="js/main.js?v=20261227p"></script>
 </body>
 </html>
