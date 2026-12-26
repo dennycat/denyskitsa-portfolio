@@ -477,3 +477,8 @@ blockquote {
 @media (max-width: 900px) { .hero-text { padding: 26px 22px; } }
 .hero-text .tag { letter-spacing: 0.2em; font-size: 12px; }
 .hero-text .role { letter-spacing: 0.2em; font-size: clamp(13px, 1.4vw, 17px); }
+
+/* hero panel: reaches out towards the photo (extension is set by js/main.js), bottom edges stay level */
+.hero-grid { align-items: stretch; }
+.hero-text { align-self: stretch; margin-right: var(--ext, 0px); }
+@media (max-width: 900px) { .hero-text { margin-right: 0; } }

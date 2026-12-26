@@ -103,3 +103,18 @@ document.querySelectorAll('.player').forEach(player => {
   addEventListener('hashchange', fromHash);
   fromHash();
 })();
+
+/* hero: stretch the text panel towards the photo, leaving a small gap */
+(function () {
+  var t = document.querySelector('.hero-text'), p = document.querySelector('.hero-text ~ .portrait, .portrait');
+  if (!t || !p) return;
+  function fit() {
+    t.style.removeProperty('--ext');
+    if (window.innerWidth <= 900) return;
+    var gap = p.getBoundingClientRect().left - t.getBoundingClientRect().right;
+    if (gap > 18) t.style.setProperty('--ext', (-(gap - 18)) + 'px');
+  }
+  fit();
+  window.addEventListener('resize', fit);
+  window.addEventListener('load', fit);
+})();
