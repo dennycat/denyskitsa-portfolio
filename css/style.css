@@ -372,3 +372,12 @@ blockquote {
   .portrait { width: min(80%, 340px); }
   .chip.c1 { left: -4%; } .chip.c2 { right: -4%; }
 }
+
+.hero-text .pitch {
+  max-width: 580px; margin: 0 0 14px; padding-left: 16px;
+  border-left: 2px solid var(--accent);
+  font-weight: 500; font-size: clamp(16px, 1.5vw, 19px); line-height: 1.55; color: #fff;
+}
+.hero-text .pitch a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.hero-text .pitch a:hover { color: #fff; }
+.hero-text .lead { color: var(--muted); font-size: 16px; }
