@@ -395,3 +395,7 @@ blockquote {
 
 .hero-text .lead, .hero-text .status, .hero-text .tag { text-shadow: 0 1px 8px rgba(3, 6, 14, 0.9), 0 0 2px rgba(3, 6, 14, 0.8); }
 .hero-text .lead { color: #aebbd0; }
+
+/* darker veil under the content sections; the hero keeps the light photo */
+.section, .footer { background: rgba(4, 6, 12, 0.74); }
+#about { background: linear-gradient(to bottom, rgba(4, 6, 12, 0.4), rgba(4, 6, 12, 0.74) 260px); }
