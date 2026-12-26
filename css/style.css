@@ -407,3 +407,9 @@ blockquote {
 .nav .brand { display: flex; flex-direction: column; gap: 4px; line-height: 1.1; }
 .nav .brand small { font: 500 9px var(--font-mono); letter-spacing: 0.28em; color: var(--accent-2); text-transform: uppercase; white-space: nowrap; }
 @media (max-width: 420px) { .nav .brand small { font-size: 7.5px; letter-spacing: 0.18em; } }
+
+/* hero closer to the header, header always underlined */
+.nav { border-bottom-color: var(--line); background: rgba(4, 5, 10, 0.55); backdrop-filter: blur(8px); }
+.hero { align-items: start; min-height: 0; }
+.hero-grid { padding: 112px 0 70px; }
+@media (max-width: 900px) { .hero-grid { padding-top: 100px; } }
