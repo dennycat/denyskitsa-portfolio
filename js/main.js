@@ -72,7 +72,7 @@ resize();
 if (!calm) requestAnimationFrame(draw);
 
 
-// Motion player. Videos never chain on their own: when one ends, the next one is loaded and waits for Play on the player's own controls.
+// Motion player. Videos never chain on their own: when one ends, the next one is loaded and waits behind the big Play button.
 (() => {
   const video = document.getElementById('mdVideo');
   const list = document.getElementById('mdList');
@@ -95,6 +95,11 @@ if (!calm) requestAnimationFrame(draw);
     if (n === index) { video.paused ? video.play().catch(() => {}) : video.pause(); }
     else show(n, true);
   }));
+  const stage = document.getElementById('mdStage');
+  document.getElementById('mdBigPlay').addEventListener('click', () => video.play().catch(() => {}));
+  const sync = () => stage.classList.toggle('paused', video.paused);
+  ['play', 'playing', 'pause', 'emptied', 'loadstart'].forEach(e => video.addEventListener(e, sync));
+  sync();
   video.addEventListener('ended', () => {
     if (clips.length < 2) { video.currentTime = 0; return; }
     show(index + 1, false);
