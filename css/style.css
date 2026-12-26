@@ -102,8 +102,8 @@ html[lang="uk"], html[lang="pl"] {
 .hero::after {
   content: ""; position: absolute; inset: 0;
   background:
-    radial-gradient(ellipse at 50% 50%, rgba(4, 5, 10, 0.5), transparent 70%),
-    linear-gradient(to bottom, rgba(4, 5, 10, 0.5), rgba(4, 5, 10, 0.12) 40%, rgba(4, 5, 10, 0.4) 100%);
+    radial-gradient(ellipse at 30% 50%, rgba(4, 5, 10, 0.3), transparent 70%),
+    linear-gradient(to bottom, rgba(4, 5, 10, 0.18), rgba(4, 5, 10, 0.04) 40%, rgba(4, 5, 10, 0.4) 100%);
 }
 
 .tag, .eyebrow {
@@ -375,7 +375,7 @@ blockquote {
 @media (max-width: 420px) { .nav .brand small { font-size: 7.5px; letter-spacing: 0.18em; } }
 
 /* hero closer to the header, header always underlined */
-.nav { border-bottom-color: var(--line); background: rgba(4, 5, 10, 0.55); backdrop-filter: blur(8px); }
+.nav { border-bottom-color: var(--line); background: rgba(4, 5, 10, 0.34); backdrop-filter: blur(8px); }
 .hero { align-items: start; min-height: 0; }
 .hero-grid { padding: 112px 0 70px; }
 @media (max-width: 900px) { .hero-grid { padding-top: 100px; } }
@@ -389,8 +389,8 @@ blockquote {
 .city::after {
   content: ""; position: absolute; inset: 0;
   background:
-    linear-gradient(to right, rgba(4,6,12,0.39), rgba(4,6,12,0.28) 55%, rgba(4,6,12,0.18)),
-    linear-gradient(to bottom, rgba(4,6,12,0.28), rgba(4,6,12,0.15) 40%, rgba(4,6,12,0.3));
+    linear-gradient(to right, rgba(4,6,12,0.2), rgba(4,6,12,0.1) 55%, rgba(4,6,12,0.05)),
+    linear-gradient(to bottom, rgba(4,6,12,0.12), rgba(4,6,12,0.04) 40%, rgba(4,6,12,0.3));
 }
 
 .hero-text .lead, .hero-text .status, .hero-text .tag { text-shadow: 0 1px 8px rgba(3, 6, 14, 0.9), 0 0 2px rgba(3, 6, 14, 0.8); }
@@ -423,3 +423,12 @@ blockquote {
   .dd.open:hover .dd-list { display: block; }
   .dd::after { display: none; }
 }
+
+/* legibility of the hero text on the lighter photo */
+.hero-text .tag { color: #e6eefb; }
+.hero-text .role { color: #c9b4ff; text-shadow: 0 1px 10px rgba(3, 6, 14, 0.95), 0 0 3px rgba(3, 6, 14, 0.9); }
+.hero-text .pitch { text-shadow: 0 1px 10px rgba(3, 6, 14, 0.95), 0 0 3px rgba(3, 6, 14, 0.7); }
+.hero-text .lead { color: #d3dded; }
+.hero-text .status { color: #cbd7ea; }
+.hero-text .name { text-shadow: 0 0 34px rgba(169, 198, 228, 0.5), 0 2px 14px rgba(3, 6, 14, 0.85); }
+.nav .brand small { color: #c9b4ff; }
