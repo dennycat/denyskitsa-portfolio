@@ -57,7 +57,7 @@ function resize() {
 }
 function draw(t) {
   ctx.clearRect(0, 0, canvas.width, canvas.height);
-  ctx.fillStyle = '#bcd6ff';
+  ctx.fillStyle = '#dce6f2';
   for (const s of stars) {
     s.y = (s.y + s.v) % canvas.height;
     ctx.globalAlpha = 0.35 + 0.35 * Math.sin(t / 900 + s.p);
