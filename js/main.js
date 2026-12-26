@@ -21,6 +21,14 @@ const onScroll = () => {
 addEventListener('scroll', onScroll, { passive: true });
 onScroll();
 
+// Skills dropdown: caret toggles it (touch screens and the burger menu); hover also opens it on desktop.
+const dd = document.getElementById('ddSkills');
+if (dd) {
+  const t = dd.querySelector('.dd-toggle');
+  t.addEventListener('click', e => { e.stopPropagation(); const o = dd.classList.toggle('open'); t.setAttribute('aria-expanded', o); });
+  document.addEventListener('click', e => { if (!dd.contains(e.target)) { dd.classList.remove('open'); t.setAttribute('aria-expanded', 'false'); } });
+}
+
 // Mobile menu.
 const menu = document.getElementById('menu');
 document.getElementById('burger').addEventListener('click', () => menu.classList.toggle('open'));
