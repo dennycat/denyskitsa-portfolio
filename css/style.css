@@ -482,3 +482,6 @@ blockquote {
 .hero-grid { align-items: stretch; }
 .hero-text { align-self: stretch; margin-right: var(--ext, 0px); }
 @media (max-width: 900px) { .hero-text { margin-right: 0; } }
+
+/* smaller main name inside the hero panel */
+.hero-text .name { font-size: clamp(30px, 3.4vw, 52px); }
