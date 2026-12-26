@@ -413,3 +413,8 @@ blockquote {
 .hero { align-items: start; min-height: 0; }
 .hero-grid { padding: 112px 0 70px; }
 @media (max-width: 900px) { .hero-grid { padding-top: 100px; } }
+
+/* test background photo */
+.city { background: #0a1424 url(../assets/img/bg.jpg) center / cover no-repeat; }
+.city canvas, .city .glint { display: none; }
+.city::after { background: linear-gradient(to bottom, rgba(4,6,12,0.82), rgba(4,6,12,0.68) 50%, rgba(4,6,12,0.82)); }
