@@ -34,14 +34,15 @@ const menu = document.getElementById('menu');
 document.getElementById('burger').addEventListener('click', () => menu.classList.toggle('open'));
 menu.addEventListener('click', e => { if (e.target.closest('a')) menu.classList.remove('open'); });
 
-// Motion player. Videos never chain on their own: when one ends, the next one is loaded and waits behind the big Play button.
-(() => {
-  const video = document.getElementById('mdVideo');
-  const list = document.getElementById('mdList');
+// Video players (one per Skills category). Videos never chain on their own: when one ends, the next one is loaded and waits behind the big Play button.
+document.querySelectorAll('.player').forEach(player => {
+  const video = player.querySelector('.stage video');
+  const list = player.querySelector('.playlist');
   if (!video || !list) return;
+  const stage = player.querySelector('.stage');
   const clips = [...list.querySelectorAll('.clip')];
-  const notes = [...document.querySelectorAll('#mdHow .how')];
-  document.getElementById('mdPlayer').classList.toggle('single', clips.length < 2);
+  const notes = [...player.querySelectorAll('.hows .how')];
+  player.classList.toggle('single', clips.length < 2);
   let index = 0;
   function show(i, play) {
     index = (i + clips.length) % clips.length;
@@ -57,8 +58,7 @@ menu.addEventListener('click', e => { if (e.target.closest('a')) menu.classList.
     if (n === index) { video.paused ? video.play().catch(() => {}) : video.pause(); }
     else show(n, true);
   }));
-  const stage = document.getElementById('mdStage');
-  document.getElementById('mdBigPlay').addEventListener('click', () => video.play().catch(() => {}));
+  player.querySelector('.bigplay').addEventListener('click', () => video.play().catch(() => {}));
   const sync = () => stage.classList.toggle('paused', video.paused);
   ['play', 'playing', 'pause', 'emptied', 'loadstart'].forEach(e => video.addEventListener(e, sync));
   sync();
@@ -66,4 +66,40 @@ menu.addEventListener('click', e => { if (e.target.closest('a')) menu.classList.
     if (clips.length < 2) { video.currentTime = 0; return; }
     show(index + 1, false);
   });
+});
+
+// Skills accordion: one category open at a time; the menu links (#skill-...) open and scroll to their category.
+(() => {
+  const items = [...document.querySelectorAll('.acc-item')];
+  if (!items.length) return;
+  function setOpen(item, open) {
+    item.classList.toggle('open', open);
+    item.querySelector('.acc-head').setAttribute('aria-expanded', open);
+    if (!open) item.querySelectorAll('video').forEach(v => v.pause());
+  }
+  function openItem(item, scroll) {
+    items.forEach(i => { if (i !== item) setOpen(i, false); });
+    setOpen(item, true);
+    if (scroll) {
+      item.scrollIntoView({ block: 'start' });
+      setTimeout(() => item.scrollIntoView({ block: 'start', behavior: 'smooth' }), 380);
+    }
+  }
+  items.forEach(item => item.querySelector('.acc-head').addEventListener('click', () => {
+    item.classList.contains('open') ? setOpen(item, false) : openItem(item, false);
+  }));
+  function fromHash() {
+    const id = location.hash === '#motion' ? '#skill-motion' : location.hash;
+    const item = id.startsWith('#skill-') && document.querySelector(id);
+    if (item && item.classList.contains('acc-item')) openItem(item, true);
+  }
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href^="#skill-"]');
+    if (!a) return;
+    e.preventDefault();
+    history.replaceState(null, '', a.getAttribute('href'));
+    fromHash();
+  });
+  addEventListener('hashchange', fromHash);
+  fromHash();
 })();

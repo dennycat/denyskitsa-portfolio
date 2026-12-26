@@ -435,3 +435,30 @@ blockquote {
 
 .about-solo > div { max-width: 780px; }
 .about-solo p:not(.eyebrow) { margin-bottom: 18px; }
+
+
+/* ---------- Skills accordion ---------- */
+.acc { display: grid; gap: 14px; counter-reset: acc; max-width: 1100px; margin-inline: auto; }
+.acc-item { background: var(--panel); border: 1px solid var(--line); scroll-margin-top: 92px; transition: border-color 0.2s; }
+.acc-item:hover, .acc-item.open { border-color: rgba(169, 198, 228, 0.5); }
+.acc-head {
+  width: 100%; display: flex; align-items: center; gap: 18px; padding: 22px 26px; cursor: pointer; text-align: left;
+  background: none; border: 0; color: #fff; counter-increment: acc;
+  font: 700 clamp(14px, 1.7vw, 18px) var(--font-title); letter-spacing: 0.12em; text-transform: uppercase;
+}
+.acc-head::before { content: counter(acc, decimal-leading-zero); font: 400 12px var(--font-mono); letter-spacing: 0.2em; color: var(--accent); }
+.acc-title { flex: 1; }
+.acc-caret { width: 14px; height: 9px; color: var(--accent); transition: transform 0.25s; flex: none; }
+.acc-item.open .acc-caret { transform: rotate(180deg); }
+.acc-body { display: grid; grid-template-rows: 0fr; visibility: hidden; transition: grid-template-rows 0.35s ease, visibility 0.35s; }
+.acc-item.open .acc-body { grid-template-rows: 1fr; visibility: visible; }
+.acc-clip { overflow: hidden; min-height: 0; }
+.acc-inner { padding: 4px 26px 30px; }
+.acc-desc { color: var(--muted); max-width: 780px; margin: 0 0 26px; }
+.stage.empty { display: grid; place-items: center; text-align: center; padding: 24px; background: rgba(0, 0, 0, 0.55); }
+.stage.empty p { color: var(--muted); max-width: 360px; font: 400 13px var(--font-mono); letter-spacing: 0.14em; text-transform: uppercase; line-height: 1.7; }
+.player .hows:empty { display: none; }
+@media (max-width: 620px) {
+  .acc-head { padding: 18px; gap: 12px; letter-spacing: 0.08em; }
+  .acc-inner { padding: 2px 14px 22px; }
+}

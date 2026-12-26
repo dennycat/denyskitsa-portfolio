@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;500;700;900&family=IBM+Plex+Mono:wght@400&family=Orbitron:wght@500;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261227h">
+  <link rel="stylesheet" href="css/style.css?v=20261227j">
 </head>
 <body>
   <div class="city" aria-hidden="true"></div>
@@ -28,7 +28,14 @@
         <a href="#skills"><span data-i18n="nav.skills">Skills</span></a>
         <button class="dd-toggle" type="button" aria-label="Skills list" aria-expanded="false"><svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
         <div class="dd-list">
-          <a href="#motion" data-i18n="nav.motion">Motion design</a>
+          <a href="#skill-ai-games" data-i18n="sk1.title">Game development with AI</a>
+          <a href="#skill-no-ai-games" data-i18n="sk2.title">Game development without AI</a>
+          <a href="#skill-ui-animation" data-i18n="sk3.title">UI design & animation</a>
+          <a href="#skill-motion" data-i18n="sk4.title">Motion design</a>
+          <a href="#skill-vfx" data-i18n="sk5.title">VFX</a>
+          <a href="#skill-unity-animation" data-i18n="sk6.title">Unity animation</a>
+          <a href="#skill-spine" data-i18n="sk7.title">Spine animation</a>
+          <a href="#skill-3d-animation" data-i18n="sk8.title">3D animation</a>
         </div>
       </div>
       <a href="#results" data-i18n="nav.results">Results</a>
@@ -78,150 +85,268 @@
     </div>
   </section>
 
-  <!-- ===================== MOTION DESIGN ===================== -->
-  <!-- New video: copy one <li> in the playlist and one <div class="how"> under the screen (same order), then add the mp4 to assets/video/motion/. -->
-  <section class="section" id="motion">
+  <!-- ===================== SKILLS (accordion) ===================== -->
+  <!-- Each skill is an <div class="acc-item">. Videos for a skill live in assets/video/<slug>/ and covers in assets/img/<slug>/.
+       To add a video to the Motion design block: copy one <li> in its playlist and one <div class="how"> (same order) and add the mp4.
+       To turn an empty block into a player: copy the whole <div class="player"> from Motion design and change the file paths. -->
+  <section class="section" id="skills">
     <div class="wrap">
       <div class="head reveal">
-        <p class="eyebrow" data-i18n="motion.eyebrow">02 / Motion design</p>
-        <h2 data-i18n="motion.title">Ads for mobile games</h2>
-        <p class="note" data-i18n="motion.note">Promo videos made in After Effects, with a short note on how each one was built.</p>
+        <p class="eyebrow" data-i18n="sk.eyebrow">02 / Skills</p>
+        <h2 data-i18n="sk.title">What I can do</h2>
+        <p class="note" data-i18n="sk.note">Open a category to see the description, the work and a note on how each piece was made.</p>
       </div>
-      <div class="player single reveal" id="mdPlayer">
-        <div class="main">
-          <div class="stage paused" id="mdStage">
-            <video id="mdVideo" controls playsinline preload="metadata" poster="assets/img/motion/lady-bug-color-by-number.jpg" src="assets/video/motion/lady-bug-color-by-number.mp4"></video>
-            <button class="bigplay" id="mdBigPlay" type="button" aria-label="Play"><svg viewBox="0.6 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a.6.6 0 0 0 .9.5l11-6.8a.6.6 0 0 0 0-1l-11-6.8a.6.6 0 0 0-.9.5z"/></svg></button>
-          </div>
-          <div id="mdHow">
-            <div class="how">
-              <span class="how-k" data-i18n="md.how">How I made it</span>
-              <h3 data-i18n="md1.title">Miraculous Ladybug: Color by Number</h3>
-              <p data-i18n="md1.text">One of my first works. After this video I was offered the Motion Designer position.</p>
-            </div>
-            <div class="how" hidden>
-              <span class="how-k" data-i18n="md.how">How I made it</span>
-              <h3 data-i18n="md2.title">Custom Club Online: Winter Way Map</h3>
-            </div>
-            <div class="how" hidden>
-              <span class="how-k" data-i18n="md.how">How I made it</span>
-              <h3 data-i18n="md3.title">LOL Surprise: Beauty Salon</h3>
-            </div>
-            <div class="how" hidden>
-              <span class="how-k" data-i18n="md.how">How I made it</span>
-              <h3 data-i18n="md4.title">Big 6: Hockey Manager</h3>
-            </div>
-            <div class="how" hidden>
-              <span class="how-k" data-i18n="md.how">How I made it</span>
-              <h3 data-i18n="md5.title">Real Car Crash</h3>
-            </div>
-            <div class="how" hidden>
-              <span class="how-k" data-i18n="md.how">How I made it</span>
-              <h3 data-i18n="md6.title">CAS: Manual Video</h3>
-            </div>
-            <div class="how" hidden>
-              <span class="how-k" data-i18n="md.how">How I made it</span>
-              <h3 data-i18n="md7.title">Custom Club Online: CLS Gold</h3>
-            </div>
-            <div class="how" hidden>
-              <span class="how-k" data-i18n="md.how">How I made it</span>
-              <h3 data-i18n="md8.title">Kids Doctor: Dentist</h3>
-            </div>
-            <div class="how" hidden>
-              <span class="how-k" data-i18n="md.how">How I made it</span>
-              <h3 data-i18n="md9.title">LOL Surprise: Girls Club</h3>
-            </div>
-            <div class="how" hidden>
-              <span class="how-k" data-i18n="md.how">How I made it</span>
-              <h3 data-i18n="md10.title">LOL Surprise: Winter</h3>
-            </div>
-            <div class="how" hidden>
-              <span class="how-k" data-i18n="md.how">How I made it</span>
-              <h3 data-i18n="md11.title">Like Nastya: Event Agency</h3>
-            </div>
-            <div class="how" hidden>
-              <span class="how-k" data-i18n="md.how">How I made it</span>
-              <h3 data-i18n="md12.title">Racing in Car: Brazil Map</h3>
-            </div>
-            <div class="how" hidden>
-              <span class="how-k" data-i18n="md.how">How I made it</span>
-              <h3 data-i18n="md13.title">Sequence Game</h3>
-            </div>
-            <div class="how" hidden>
-              <span class="how-k" data-i18n="md.how">How I made it</span>
-              <h3 data-i18n="md14.title">War Dog</h3>
+      <div class="acc">
+      <div class="acc-item reveal" id="skill-ai-games">
+        <button class="acc-head" type="button" aria-expanded="false" aria-controls="panel-ai-games">
+          <span class="acc-title" data-i18n="sk1.title">Game development with AI</span>
+          <svg class="acc-caret" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        </button>
+        <div class="acc-body" id="panel-ai-games"><div class="acc-clip"><div class="acc-inner">
+          <p class="acc-desc" data-i18n="sk1.desc">Description will be added soon.</p>
+          <div class="player single">
+            <div class="main">
+              <div class="stage empty"><p data-i18n="sk.empty">Portfolio videos for this category will appear here.</p></div>
+              <div class="hows"></div>
             </div>
           </div>
-        </div>
-        <div class="side">
-          <ol class="playlist" id="mdList">
-            <li><button class="clip active" type="button" data-src="assets/video/motion/lady-bug-color-by-number.mp4" data-poster="assets/img/motion/lady-bug-color-by-number.jpg">
-              <img src="assets/img/motion/lady-bug-color-by-number.jpg" alt="" width="320" height="180" loading="lazy">
-              <span class="meta"><strong data-i18n="md1.short">Ladybug: Color by Number</strong></span>
-            </button></li>
-            <li><button class="clip" type="button" data-src="assets/video/motion/custom-club-winter-way.mp4" data-poster="assets/img/motion/custom-club-winter-way.jpg">
-              <img src="assets/img/motion/custom-club-winter-way.jpg" alt="" width="320" height="180" loading="lazy">
-              <span class="meta"><strong data-i18n="md2.short">Custom Club Online: Winter Way Map</strong></span>
-            </button></li>
-            <li><button class="clip" type="button" data-src="assets/video/motion/lol-surprise-beauty-salon.mp4" data-poster="assets/img/motion/lol-surprise-beauty-salon.jpg">
-              <img src="assets/img/motion/lol-surprise-beauty-salon.jpg" alt="" width="320" height="180" loading="lazy">
-              <span class="meta"><strong data-i18n="md3.short">LOL Surprise: Beauty Salon</strong></span>
-            </button></li>
-            <li><button class="clip" type="button" data-src="assets/video/motion/big-6-hockey-manager.mp4" data-poster="assets/img/motion/big-6-hockey-manager.jpg">
-              <img src="assets/img/motion/big-6-hockey-manager.jpg" alt="" width="320" height="180" loading="lazy">
-              <span class="meta"><strong data-i18n="md4.short">Big 6: Hockey Manager</strong></span>
-            </button></li>
-            <li><button class="clip" type="button" data-src="assets/video/motion/real-car-crash.mp4" data-poster="assets/img/motion/real-car-crash.jpg">
-              <img src="assets/img/motion/real-car-crash.jpg" alt="" width="320" height="180" loading="lazy">
-              <span class="meta"><strong data-i18n="md5.short">Real Car Crash</strong></span>
-            </button></li>
-            <li><button class="clip" type="button" data-src="assets/video/motion/cas-manual-video.mp4" data-poster="assets/img/motion/cas-manual-video.jpg">
-              <img src="assets/img/motion/cas-manual-video.jpg" alt="" width="320" height="180" loading="lazy">
-              <span class="meta"><strong data-i18n="md6.short">CAS: Manual Video</strong></span>
-            </button></li>
-            <li><button class="clip" type="button" data-src="assets/video/motion/custom-club-cls-gold.mp4" data-poster="assets/img/motion/custom-club-cls-gold.jpg">
-              <img src="assets/img/motion/custom-club-cls-gold.jpg" alt="" width="320" height="180" loading="lazy">
-              <span class="meta"><strong data-i18n="md7.short">Custom Club Online: CLS Gold</strong></span>
-            </button></li>
-            <li><button class="clip" type="button" data-src="assets/video/motion/kids-doctor-dentist.mp4" data-poster="assets/img/motion/kids-doctor-dentist.jpg">
-              <img src="assets/img/motion/kids-doctor-dentist.jpg" alt="" width="320" height="180" loading="lazy">
-              <span class="meta"><strong data-i18n="md8.short">Kids Doctor: Dentist</strong></span>
-            </button></li>
-            <li><button class="clip" type="button" data-src="assets/video/motion/lol-surprise-girls-club.mp4" data-poster="assets/img/motion/lol-surprise-girls-club.jpg">
-              <img src="assets/img/motion/lol-surprise-girls-club.jpg" alt="" width="320" height="180" loading="lazy">
-              <span class="meta"><strong data-i18n="md9.short">LOL Surprise: Girls Club</strong></span>
-            </button></li>
-            <li><button class="clip" type="button" data-src="assets/video/motion/lol-surprise-winter.mp4" data-poster="assets/img/motion/lol-surprise-winter.jpg">
-              <img src="assets/img/motion/lol-surprise-winter.jpg" alt="" width="320" height="180" loading="lazy">
-              <span class="meta"><strong data-i18n="md10.short">LOL Surprise: Winter</strong></span>
-            </button></li>
-            <li><button class="clip" type="button" data-src="assets/video/motion/like-nastya-event-agency.mp4" data-poster="assets/img/motion/like-nastya-event-agency.jpg">
-              <img src="assets/img/motion/like-nastya-event-agency.jpg" alt="" width="320" height="180" loading="lazy">
-              <span class="meta"><strong data-i18n="md11.short">Like Nastya: Event Agency</strong></span>
-            </button></li>
-            <li><button class="clip" type="button" data-src="assets/video/motion/racing-in-car-brazil-map.mp4" data-poster="assets/img/motion/racing-in-car-brazil-map.jpg">
-              <img src="assets/img/motion/racing-in-car-brazil-map.jpg" alt="" width="320" height="180" loading="lazy">
-              <span class="meta"><strong data-i18n="md12.short">Racing in Car: Brazil Map</strong></span>
-            </button></li>
-            <li><button class="clip" type="button" data-src="assets/video/motion/sequence-game.mp4" data-poster="assets/img/motion/sequence-game.jpg">
-              <img src="assets/img/motion/sequence-game.jpg" alt="" width="320" height="180" loading="lazy">
-              <span class="meta"><strong data-i18n="md13.short">Sequence Game</strong></span>
-            </button></li>
-            <li><button class="clip" type="button" data-src="assets/video/motion/war-dog.mp4" data-poster="assets/img/motion/war-dog.jpg">
-              <img src="assets/img/motion/war-dog.jpg" alt="" width="320" height="180" loading="lazy">
-              <span class="meta"><strong data-i18n="md14.short">War Dog</strong></span>
-            </button></li>
-          </ol>
-        </div>
+        </div></div></div>
+      </div>
+      <div class="acc-item reveal" id="skill-no-ai-games">
+        <button class="acc-head" type="button" aria-expanded="false" aria-controls="panel-no-ai-games">
+          <span class="acc-title" data-i18n="sk2.title">Game development without AI</span>
+          <svg class="acc-caret" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        </button>
+        <div class="acc-body" id="panel-no-ai-games"><div class="acc-clip"><div class="acc-inner">
+          <p class="acc-desc" data-i18n="sk2.desc">Description will be added soon.</p>
+          <div class="player single">
+            <div class="main">
+              <div class="stage empty"><p data-i18n="sk.empty">Portfolio videos for this category will appear here.</p></div>
+              <div class="hows"></div>
+            </div>
+          </div>
+        </div></div></div>
+      </div>
+      <div class="acc-item reveal" id="skill-ui-animation">
+        <button class="acc-head" type="button" aria-expanded="false" aria-controls="panel-ui-animation">
+          <span class="acc-title" data-i18n="sk3.title">UI design & animation</span>
+          <svg class="acc-caret" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        </button>
+        <div class="acc-body" id="panel-ui-animation"><div class="acc-clip"><div class="acc-inner">
+          <p class="acc-desc" data-i18n="sk3.desc">Description will be added soon.</p>
+          <div class="player single">
+            <div class="main">
+              <div class="stage empty"><p data-i18n="sk.empty">Portfolio videos for this category will appear here.</p></div>
+              <div class="hows"></div>
+            </div>
+          </div>
+        </div></div></div>
+      </div>
+      <div class="acc-item reveal" id="skill-motion">
+        <button class="acc-head" type="button" aria-expanded="false" aria-controls="panel-motion">
+          <span class="acc-title" data-i18n="sk4.title">Motion design</span>
+          <svg class="acc-caret" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        </button>
+        <div class="acc-body" id="panel-motion"><div class="acc-clip"><div class="acc-inner">
+          <p class="acc-desc" data-i18n="sk4.desc">Promo videos made in After Effects, with a short note on how each one was built.</p>
+          <div class="player single">
+              <div class="main">
+                <div class="stage paused">
+                  <video controls playsinline preload="metadata" poster="assets/img/motion/lady-bug-color-by-number.jpg" src="assets/video/motion/lady-bug-color-by-number.mp4"></video>
+                  <button class="bigplay" type="button" aria-label="Play"><svg viewBox="0.6 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a.6.6 0 0 0 .9.5l11-6.8a.6.6 0 0 0 0-1l-11-6.8a.6.6 0 0 0-.9.5z"/></svg></button>
+                </div>
+                <div class="hows">
+                  <div class="how">
+                    <span class="how-k" data-i18n="md.how">How I made it</span>
+                    <h3 data-i18n="md1.title">Miraculous Ladybug: Color by Number</h3>
+                    <p data-i18n="md1.text">One of my first works. After this video I was offered the Motion Designer position.</p>
+                  </div>
+                  <div class="how" hidden>
+                    <span class="how-k" data-i18n="md.how">How I made it</span>
+                    <h3 data-i18n="md2.title">Custom Club Online: Winter Way Map</h3>
+                  </div>
+                  <div class="how" hidden>
+                    <span class="how-k" data-i18n="md.how">How I made it</span>
+                    <h3 data-i18n="md3.title">LOL Surprise: Beauty Salon</h3>
+                  </div>
+                  <div class="how" hidden>
+                    <span class="how-k" data-i18n="md.how">How I made it</span>
+                    <h3 data-i18n="md4.title">Big 6: Hockey Manager</h3>
+                  </div>
+                  <div class="how" hidden>
+                    <span class="how-k" data-i18n="md.how">How I made it</span>
+                    <h3 data-i18n="md5.title">Real Car Crash</h3>
+                  </div>
+                  <div class="how" hidden>
+                    <span class="how-k" data-i18n="md.how">How I made it</span>
+                    <h3 data-i18n="md6.title">CAS: Manual Video</h3>
+                  </div>
+                  <div class="how" hidden>
+                    <span class="how-k" data-i18n="md.how">How I made it</span>
+                    <h3 data-i18n="md7.title">Custom Club Online: CLS Gold</h3>
+                  </div>
+                  <div class="how" hidden>
+                    <span class="how-k" data-i18n="md.how">How I made it</span>
+                    <h3 data-i18n="md8.title">Kids Doctor: Dentist</h3>
+                  </div>
+                  <div class="how" hidden>
+                    <span class="how-k" data-i18n="md.how">How I made it</span>
+                    <h3 data-i18n="md9.title">LOL Surprise: Girls Club</h3>
+                  </div>
+                  <div class="how" hidden>
+                    <span class="how-k" data-i18n="md.how">How I made it</span>
+                    <h3 data-i18n="md10.title">LOL Surprise: Winter</h3>
+                  </div>
+                  <div class="how" hidden>
+                    <span class="how-k" data-i18n="md.how">How I made it</span>
+                    <h3 data-i18n="md11.title">Like Nastya: Event Agency</h3>
+                  </div>
+                  <div class="how" hidden>
+                    <span class="how-k" data-i18n="md.how">How I made it</span>
+                    <h3 data-i18n="md12.title">Racing in Car: Brazil Map</h3>
+                  </div>
+                  <div class="how" hidden>
+                    <span class="how-k" data-i18n="md.how">How I made it</span>
+                    <h3 data-i18n="md13.title">Sequence Game</h3>
+                  </div>
+                  <div class="how" hidden>
+                    <span class="how-k" data-i18n="md.how">How I made it</span>
+                    <h3 data-i18n="md14.title">War Dog</h3>
+                  </div>
+                </div>
+              </div>
+              <div class="side">
+                <ol class="playlist">
+                  <li><button class="clip active" type="button" data-src="assets/video/motion/lady-bug-color-by-number.mp4" data-poster="assets/img/motion/lady-bug-color-by-number.jpg">
+                    <img src="assets/img/motion/lady-bug-color-by-number.jpg" alt="" width="320" height="180" loading="lazy">
+                    <span class="meta"><strong data-i18n="md1.short">Ladybug: Color by Number</strong></span>
+                  </button></li>
+                  <li><button class="clip" type="button" data-src="assets/video/motion/custom-club-winter-way.mp4" data-poster="assets/img/motion/custom-club-winter-way.jpg">
+                    <img src="assets/img/motion/custom-club-winter-way.jpg" alt="" width="320" height="180" loading="lazy">
+                    <span class="meta"><strong data-i18n="md2.short">Custom Club Online: Winter Way Map</strong></span>
+                  </button></li>
+                  <li><button class="clip" type="button" data-src="assets/video/motion/lol-surprise-beauty-salon.mp4" data-poster="assets/img/motion/lol-surprise-beauty-salon.jpg">
+                    <img src="assets/img/motion/lol-surprise-beauty-salon.jpg" alt="" width="320" height="180" loading="lazy">
+                    <span class="meta"><strong data-i18n="md3.short">LOL Surprise: Beauty Salon</strong></span>
+                  </button></li>
+                  <li><button class="clip" type="button" data-src="assets/video/motion/big-6-hockey-manager.mp4" data-poster="assets/img/motion/big-6-hockey-manager.jpg">
+                    <img src="assets/img/motion/big-6-hockey-manager.jpg" alt="" width="320" height="180" loading="lazy">
+                    <span class="meta"><strong data-i18n="md4.short">Big 6: Hockey Manager</strong></span>
+                  </button></li>
+                  <li><button class="clip" type="button" data-src="assets/video/motion/real-car-crash.mp4" data-poster="assets/img/motion/real-car-crash.jpg">
+                    <img src="assets/img/motion/real-car-crash.jpg" alt="" width="320" height="180" loading="lazy">
+                    <span class="meta"><strong data-i18n="md5.short">Real Car Crash</strong></span>
+                  </button></li>
+                  <li><button class="clip" type="button" data-src="assets/video/motion/cas-manual-video.mp4" data-poster="assets/img/motion/cas-manual-video.jpg">
+                    <img src="assets/img/motion/cas-manual-video.jpg" alt="" width="320" height="180" loading="lazy">
+                    <span class="meta"><strong data-i18n="md6.short">CAS: Manual Video</strong></span>
+                  </button></li>
+                  <li><button class="clip" type="button" data-src="assets/video/motion/custom-club-cls-gold.mp4" data-poster="assets/img/motion/custom-club-cls-gold.jpg">
+                    <img src="assets/img/motion/custom-club-cls-gold.jpg" alt="" width="320" height="180" loading="lazy">
+                    <span class="meta"><strong data-i18n="md7.short">Custom Club Online: CLS Gold</strong></span>
+                  </button></li>
+                  <li><button class="clip" type="button" data-src="assets/video/motion/kids-doctor-dentist.mp4" data-poster="assets/img/motion/kids-doctor-dentist.jpg">
+                    <img src="assets/img/motion/kids-doctor-dentist.jpg" alt="" width="320" height="180" loading="lazy">
+                    <span class="meta"><strong data-i18n="md8.short">Kids Doctor: Dentist</strong></span>
+                  </button></li>
+                  <li><button class="clip" type="button" data-src="assets/video/motion/lol-surprise-girls-club.mp4" data-poster="assets/img/motion/lol-surprise-girls-club.jpg">
+                    <img src="assets/img/motion/lol-surprise-girls-club.jpg" alt="" width="320" height="180" loading="lazy">
+                    <span class="meta"><strong data-i18n="md9.short">LOL Surprise: Girls Club</strong></span>
+                  </button></li>
+                  <li><button class="clip" type="button" data-src="assets/video/motion/lol-surprise-winter.mp4" data-poster="assets/img/motion/lol-surprise-winter.jpg">
+                    <img src="assets/img/motion/lol-surprise-winter.jpg" alt="" width="320" height="180" loading="lazy">
+                    <span class="meta"><strong data-i18n="md10.short">LOL Surprise: Winter</strong></span>
+                  </button></li>
+                  <li><button class="clip" type="button" data-src="assets/video/motion/like-nastya-event-agency.mp4" data-poster="assets/img/motion/like-nastya-event-agency.jpg">
+                    <img src="assets/img/motion/like-nastya-event-agency.jpg" alt="" width="320" height="180" loading="lazy">
+                    <span class="meta"><strong data-i18n="md11.short">Like Nastya: Event Agency</strong></span>
+                  </button></li>
+                  <li><button class="clip" type="button" data-src="assets/video/motion/racing-in-car-brazil-map.mp4" data-poster="assets/img/motion/racing-in-car-brazil-map.jpg">
+                    <img src="assets/img/motion/racing-in-car-brazil-map.jpg" alt="" width="320" height="180" loading="lazy">
+                    <span class="meta"><strong data-i18n="md12.short">Racing in Car: Brazil Map</strong></span>
+                  </button></li>
+                  <li><button class="clip" type="button" data-src="assets/video/motion/sequence-game.mp4" data-poster="assets/img/motion/sequence-game.jpg">
+                    <img src="assets/img/motion/sequence-game.jpg" alt="" width="320" height="180" loading="lazy">
+                    <span class="meta"><strong data-i18n="md13.short">Sequence Game</strong></span>
+                  </button></li>
+                  <li><button class="clip" type="button" data-src="assets/video/motion/war-dog.mp4" data-poster="assets/img/motion/war-dog.jpg">
+                    <img src="assets/img/motion/war-dog.jpg" alt="" width="320" height="180" loading="lazy">
+                    <span class="meta"><strong data-i18n="md14.short">War Dog</strong></span>
+                  </button></li>
+                </ol>
+              </div>
+            </div>
+        </div></div></div>
+      </div>
+      <div class="acc-item reveal" id="skill-vfx">
+        <button class="acc-head" type="button" aria-expanded="false" aria-controls="panel-vfx">
+          <span class="acc-title" data-i18n="sk5.title">VFX</span>
+          <svg class="acc-caret" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        </button>
+        <div class="acc-body" id="panel-vfx"><div class="acc-clip"><div class="acc-inner">
+          <p class="acc-desc" data-i18n="sk5.desc">Description will be added soon.</p>
+          <div class="player single">
+            <div class="main">
+              <div class="stage empty"><p data-i18n="sk.empty">Portfolio videos for this category will appear here.</p></div>
+              <div class="hows"></div>
+            </div>
+          </div>
+        </div></div></div>
+      </div>
+      <div class="acc-item reveal" id="skill-unity-animation">
+        <button class="acc-head" type="button" aria-expanded="false" aria-controls="panel-unity-animation">
+          <span class="acc-title" data-i18n="sk6.title">Unity animation</span>
+          <svg class="acc-caret" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        </button>
+        <div class="acc-body" id="panel-unity-animation"><div class="acc-clip"><div class="acc-inner">
+          <p class="acc-desc" data-i18n="sk6.desc">Description will be added soon.</p>
+          <div class="player single">
+            <div class="main">
+              <div class="stage empty"><p data-i18n="sk.empty">Portfolio videos for this category will appear here.</p></div>
+              <div class="hows"></div>
+            </div>
+          </div>
+        </div></div></div>
+      </div>
+      <div class="acc-item reveal" id="skill-spine">
+        <button class="acc-head" type="button" aria-expanded="false" aria-controls="panel-spine">
+          <span class="acc-title" data-i18n="sk7.title">Spine animation</span>
+          <svg class="acc-caret" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        </button>
+        <div class="acc-body" id="panel-spine"><div class="acc-clip"><div class="acc-inner">
+          <p class="acc-desc" data-i18n="sk7.desc">Description will be added soon.</p>
+          <div class="player single">
+            <div class="main">
+              <div class="stage empty"><p data-i18n="sk.empty">Portfolio videos for this category will appear here.</p></div>
+              <div class="hows"></div>
+            </div>
+          </div>
+        </div></div></div>
+      </div>
+      <div class="acc-item reveal" id="skill-3d-animation">
+        <button class="acc-head" type="button" aria-expanded="false" aria-controls="panel-3d-animation">
+          <span class="acc-title" data-i18n="sk8.title">3D animation</span>
+          <svg class="acc-caret" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        </button>
+        <div class="acc-body" id="panel-3d-animation"><div class="acc-clip"><div class="acc-inner">
+          <p class="acc-desc" data-i18n="sk8.desc">Description will be added soon.</p>
+          <div class="player single">
+            <div class="main">
+              <div class="stage empty"><p data-i18n="sk.empty">Portfolio videos for this category will appear here.</p></div>
+              <div class="hows"></div>
+            </div>
+          </div>
+        </div></div></div>
+      </div>
       </div>
     </div>
   </section>
 
-  <!-- ===================== SKILLS ===================== -->
-  <section class="section" id="skills">
+  <!-- ===================== TOOLS ===================== -->
+  <section class="section" id="tools">
     <div class="wrap">
       <div class="head reveal">
-        <p class="eyebrow" data-i18n="skills.eyebrow">03 / Skills</p>
+        <p class="eyebrow" data-i18n="skills.eyebrow">03 / Tools</p>
         <h2 data-i18n="skills.title">What I do</h2>
       </div>
       <div class="grid grid-3">
@@ -333,7 +458,7 @@
     <span data-i18n="footer.end">// END OF TRANSMISSION</span>
   </footer>
 
-  <script src="js/i18n.js?v=20261227h"></script>
-  <script src="js/main.js?v=20261227h"></script>
+  <script src="js/i18n.js?v=20261227j"></script>
+  <script src="js/main.js?v=20261227j"></script>
 </body>
 </html>
