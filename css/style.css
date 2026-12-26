@@ -485,3 +485,8 @@ blockquote {
 
 /* smaller main name inside the hero panel */
 .hero-text .name { font-size: clamp(30px, 3.4vw, 52px); }
+
+/* larger brand in the corner */
+.nav .brand { font-size: 20px; }
+.nav .brand small { font-size: 11px; }
+@media (max-width: 600px) { .nav .brand { font-size: 16px; } .nav .brand small { font-size: 8.5px; letter-spacing: 0.2em; } }
