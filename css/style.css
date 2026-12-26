@@ -294,7 +294,7 @@ blockquote {
   box-shadow: 0 0 34px rgba(46, 168, 255, 0.45);
   transition: scale 0.2s, opacity 0.25s, background 0.2s;
 }
-.bigplay svg { width: 46%; fill: currentColor; translate: 6% 0; }
+.bigplay svg { width: 46%; fill: currentColor; }
 .bigplay:hover { scale: 1.08; background: rgba(46, 168, 255, 0.22); }
 .stage:not(.paused) .bigplay { opacity: 0; pointer-events: none; }
 .how { margin-top: 22px; padding: 22px 26px; background: var(--panel); border-left: 2px solid var(--accent-2); }
