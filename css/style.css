@@ -403,3 +403,7 @@ blockquote {
   animation: glint 16s ease-in-out infinite;
 }
 @keyframes glint { 0% { left: -40%; } 55%, 100% { left: 140%; } }
+
+.nav .brand { display: flex; flex-direction: column; gap: 4px; line-height: 1.1; }
+.nav .brand small { font: 500 9px var(--font-mono); letter-spacing: 0.28em; color: var(--accent-2); text-transform: uppercase; white-space: nowrap; }
+@media (max-width: 420px) { .nav .brand small { font-size: 7.5px; letter-spacing: 0.18em; } }
