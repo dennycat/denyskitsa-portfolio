@@ -381,3 +381,5 @@ blockquote {
 .hero-text .pitch a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 .hero-text .pitch a:hover { color: #fff; }
 .hero-text .lead { color: var(--muted); font-size: 16px; }
+
+.photo.has .ph { display: none; }
