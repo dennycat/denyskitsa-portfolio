@@ -508,3 +508,4 @@ blockquote {
 .brand-list { grid-template-columns: repeat(3, 1fr); }
 .brand { height: 120px; }
 @media (max-width: 900px) { .brand-list { grid-template-columns: repeat(2, 1fr); } .brand { height: 104px; } }
+.brand.empty { border-style: dashed; background: transparent; }
