@@ -126,7 +126,7 @@ const TRANSLATIONS = {
     "md1.text": "Jedna z moich pierwszych prac. Po tym filmie zaproponowano mi stanowisko motion designera.",
     "nav.about": "O mnie", "nav.skills": "Umiejętności", "nav.results": "Wyniki", "nav.experience": "Doświadczenie", "nav.contact": "Kontakt",
     "hero.tag": "// PROFIL WCZYTANY · PONAD 10 LAT W GRACH MOBILNYCH",
-    "hero.role": "Unity Developer · VFX i animacje",
+    "hero.role": "Unity Developer · VFX i animacja",
     "hero.pitch": "Potrafię poprowadzić grę od pomysłu do premiery: wyreżyserować każdą scenę, ujęcie kamery i akcję jak w hollywoodzkim filmie oraz zaprojektować każde wydarzenie tak, by grało się ciekawie, jak w <a href=\"https://dennycat.github.io/space-zone-game/\" target=\"_blank\" rel=\"noopener\">SPACE ZONE</a>.",
     "hero.sub": "Ponad 50 projektów, w tym gry na licencjach: Hello Kitty, Miraculous Biedronka i Czarny Kot, Masza i Niedźwiedź, Trzy Koty, Łuntik, Wład i Nikita, Barboskiny, Hippa i inne.",
     "hero.skills": "Moje umiejętności", "hero.contact": "Napisz do mnie",
@@ -188,7 +188,7 @@ const TRANSLATIONS = {
   const titles = {
     en: base,
     uk: 'Denys Kitsa — Unity-розробник · VFX і анімація',
-    pl: 'Denys Kitsa — Unity Developer · VFX i animacje'
+    pl: 'Denys Kitsa — Unity Developer · VFX i animacja'
   };
   const buttons = document.querySelectorAll('#lang button');
   function apply(lang) {
