@@ -517,3 +517,8 @@ blockquote {
 @media (max-width: 900px) { .brand-list { grid-template-columns: repeat(2, 1fr); } }
 .about-solo > div { margin-right: var(--aext, 0px); }
 @media (max-width: 900px) { .about-solo > div { margin-right: 0; } }
+
+/* language switcher: readable on the light part of the background */
+.lang button { color: #e3ecf8; font-weight: 600; text-shadow: 0 1px 6px rgba(3, 6, 14, 0.95), 0 0 2px rgba(3, 6, 14, 0.9); }
+.lang button:hover { color: #fff; }
+.lang button.active { color: #fff; background: rgba(5, 8, 16, 0.7); border-color: var(--accent); }
