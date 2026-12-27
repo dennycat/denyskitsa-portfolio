@@ -78,7 +78,6 @@ document.querySelectorAll('.player').forEach(player => {
     if (!open) item.querySelectorAll('video').forEach(v => v.pause());
   }
   function openItem(item, scroll) {
-    items.forEach(i => { if (i !== item) setOpen(i, false); });
     setOpen(item, true);
     if (scroll) {
       item.scrollIntoView({ block: 'start' });
@@ -118,3 +117,9 @@ document.querySelectorAll('.player').forEach(player => {
   window.addEventListener('resize', fit);
   window.addEventListener('load', fit);
 })();
+
+/* with several tabs open, only one video plays at a time */
+document.addEventListener('play', e => {
+  if (e.target.tagName !== 'VIDEO') return;
+  document.querySelectorAll('.acc-item video').forEach(v => { if (v !== e.target) v.pause(); });
+}, true);
