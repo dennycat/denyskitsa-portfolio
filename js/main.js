@@ -138,3 +138,12 @@ document.addEventListener('play', e => {
   window.addEventListener('resize', fit);
   window.addEventListener('load', fit);
 })();
+
+/* Show the "Download CV" button only when the PDF is actually on the site. */
+(function () {
+  const b = document.getElementById('cv-btn');
+  if (!b) return;
+  fetch(b.getAttribute('href'), { method: 'HEAD' })
+    .then(r => { if (r.ok) b.hidden = false; })
+    .catch(() => {});
+})();
