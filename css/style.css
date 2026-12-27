@@ -536,3 +536,20 @@ blockquote {
 .btn-cv { display: inline-flex; align-items: center; gap: 8px; }
 .btn-cv svg { width: 14px; height: 14px; flex: none; }
 .btn-cv small { font: 600 9px var(--font-mono); letter-spacing: .12em; padding: 2px 5px; border: 1px solid var(--accent); color: var(--accent); }
+
+/* Hero v2: fixed photo column on the right, panel fills the rest with an 18px gap (no overlap),
+   panel is trimmed to the photo frame's natural height (aspect 1024/1386). */
+@media (min-width: 901px) {
+  .hero-grid { grid-template-columns: minmax(0, 1fr) clamp(300px, 36vw, 440px); gap: 18px; }
+  .hero-text { margin-right: 0; padding: clamp(18px, 2vw, 28px) clamp(22px, 2.6vw, 38px); }
+  .portrait { justify-self: end; width: 100%; }
+}
+.hero-text .tag { font-size: 11px; }
+.hero-text .name { margin: 8px 0 4px; }
+.hero-text .role { margin-bottom: 10px; }
+.hero-text .author { margin: 6px 0 12px; gap: 8px; }
+.hero-text .author p { font-size: 14px; line-height: 1.5; }
+.hero-text .actions { margin-top: 4px; }
+.hero-text .status { margin-top: 12px; }
+.hero-text .socials { margin-top: 10px; }
+.hero-text .socials a { width: 36px; height: 36px; }
