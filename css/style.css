@@ -522,3 +522,8 @@ blockquote {
 .lang button { color: #e3ecf8; font-weight: 600; text-shadow: 0 1px 6px rgba(3, 6, 14, 0.95), 0 0 2px rgba(3, 6, 14, 0.9); }
 .lang button:hover { color: #fff; }
 .lang button.active { color: #fff; background: rgba(5, 8, 16, 0.7); border-color: var(--accent); }
+
+/* Author's word in the hero panel */
+.hero-text .author { max-width: none; margin: 14px 0 22px; display: grid; gap: 12px; }
+.hero-text .author p { margin: 0; font-size: 15px; line-height: 1.6; color: #d3dded; text-shadow: 0 1px 8px rgba(3, 6, 14, 0.9), 0 0 2px rgba(3, 6, 14, 0.8); }
+@media (max-width: 600px) { .hero-text .author p { font-size: 14px; } }
