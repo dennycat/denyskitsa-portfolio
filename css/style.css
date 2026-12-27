@@ -509,3 +509,11 @@ blockquote {
 .brand-list .brand { height: 120px; }
 @media (max-width: 900px) { .brand-list { grid-template-columns: repeat(2, 1fr); } .brand-list .brand { height: 104px; } }
 .brand-list .brand.empty { border-style: dashed; background: transparent; }
+
+/* about: full width, flush with the hero edges */
+.about-solo > div { max-width: none; }
+.brand-list { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 1000px) { .brand-list { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 900px) { .brand-list { grid-template-columns: repeat(2, 1fr); } }
+.about-solo > div { margin-right: var(--aext, 0px); }
+@media (max-width: 900px) { .about-solo > div { margin-right: 0; } }

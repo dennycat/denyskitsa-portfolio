@@ -123,3 +123,18 @@ document.addEventListener('play', e => {
   if (e.target.tagName !== 'VIDEO') return;
   document.querySelectorAll('.acc-item video').forEach(v => { if (v !== e.target) v.pause(); });
 }, true);
+
+/* about: right edge flush with the photo frame in the hero */
+(function () {
+  var photo = document.querySelector('.photo'), grid = document.querySelector('.hero-grid'), solo = document.querySelector('.about-solo');
+  if (!photo || !grid || !solo) return;
+  function fit() {
+    solo.style.removeProperty('--aext');
+    if (window.innerWidth <= 900) return;
+    var d = grid.getBoundingClientRect().right - photo.getBoundingClientRect().right;
+    if (d > 0) solo.style.setProperty('--aext', d + 'px');
+  }
+  fit();
+  window.addEventListener('resize', fit);
+  window.addEventListener('load', fit);
+})();
