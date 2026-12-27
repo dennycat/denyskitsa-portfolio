@@ -37,7 +37,7 @@ const TRANSLATIONS = {
     "md1.text": "Одна з моїх перших робіт. Після цього ролика мені запропонували посаду моушн-дизайнера.",
     "nav.about": "Про мене", "nav.skills": "Навички", "nav.results": "Результати", "nav.experience": "Досвід", "nav.contact": "Контакти",
     "hero.tag": "// ПРОФІЛЬ ЗАВАНТАЖЕНО · ПОНАД 10 РОКІВ У МОБІЛЬНИХ ІГРАХ",
-    "hero.role": "Unity-розробник · VFX і анімація",
+    "hero.role": "Unity-розробник · VFX і анімації",
     "hero.pitch": "Можу провести гру від ідеї до релізу: поставити кожну сцену, ракурс і екшн-момент як у голлівудському фільмі та продумати кожну подію так, щоб грати було цікаво, як у <a href=\"https://dennycat.github.io/space-zone-game/\" target=\"_blank\" rel=\"noopener\">SPACE ZONE</a>.",
     "hero.sub": "50+ проєктів, серед них ігри за ліцензіями: Hello Kitty, Леді Баг, «Маша і Ведмідь», «Три Коти», Лунтік, «Влад і Нікіта», «Барбоскіни», Гіппа та інші.",
     "hero.skills": "Мої навички", "hero.contact": "Зв’язатися",
@@ -126,7 +126,7 @@ const TRANSLATIONS = {
     "md1.text": "Jedna z moich pierwszych prac. Po tym filmie zaproponowano mi stanowisko motion designera.",
     "nav.about": "O mnie", "nav.skills": "Umiejętności", "nav.results": "Wyniki", "nav.experience": "Doświadczenie", "nav.contact": "Kontakt",
     "hero.tag": "// PROFIL WCZYTANY · PONAD 10 LAT W GRACH MOBILNYCH",
-    "hero.role": "Unity Developer · VFX i animacja",
+    "hero.role": "Unity Developer · VFX i animacje",
     "hero.pitch": "Potrafię poprowadzić grę od pomysłu do premiery: wyreżyserować każdą scenę, ujęcie kamery i akcję jak w hollywoodzkim filmie oraz zaprojektować każde wydarzenie tak, by grało się ciekawie, jak w <a href=\"https://dennycat.github.io/space-zone-game/\" target=\"_blank\" rel=\"noopener\">SPACE ZONE</a>.",
     "hero.sub": "Ponad 50 projektów, w tym gry na licencjach: Hello Kitty, Miraculous Biedronka i Czarny Kot, Masza i Niedźwiedź, Trzy Koty, Łuntik, Wład i Nikita, Barboskiny, Hippa i inne.",
     "hero.skills": "Moje umiejętności", "hero.contact": "Napisz do mnie",
@@ -187,8 +187,8 @@ const TRANSLATIONS = {
   const base = document.title;
   const titles = {
     en: base,
-    uk: 'Denys Kitsa — Unity-розробник · VFX і анімація',
-    pl: 'Denys Kitsa — Unity Developer · VFX i animacja'
+    uk: 'Denys Kitsa — Unity-розробник · VFX і анімації',
+    pl: 'Denys Kitsa — Unity Developer · VFX i animacje'
   };
   const buttons = document.querySelectorAll('#lang button');
   function apply(lang) {
