@@ -505,3 +505,6 @@ blockquote {
 .brand img { position: absolute; inset: 12px 16px; width: calc(100% - 32px); height: calc(100% - 24px); object-fit: contain; }
 .brand.has .bn { visibility: hidden; }
 @media (max-width: 900px) { .brand-list { grid-template-columns: repeat(2, 1fr); } }
+.brand-list { grid-template-columns: repeat(3, 1fr); }
+.brand { height: 120px; }
+@media (max-width: 900px) { .brand-list { grid-template-columns: repeat(2, 1fr); } .brand { height: 104px; } }
