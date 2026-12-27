@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;500;700;900&family=IBM+Plex+Mono:wght@400&family=Orbitron:wght@500;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261228u">
+  <link rel="stylesheet" href="css/style.css?v=20261228v">
 </head>
 <body>
   <div class="city" aria-hidden="true"></div>
@@ -450,12 +450,36 @@
           <svg class="acc-caret" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
         </button>
         <div class="acc-body" id="panel-cutscenes"><div class="acc-clip"><div class="acc-inner">
-          <p class="acc-desc" data-i18n="sk9.desc">Description will be added soon.</p>
+          <p class="acc-desc" data-i18n="sk9.desc">Examples of cutscenes made in Unity using tween programming for the behaviour of Spine characters, the camera and the environment. Effects: Particle System.</p>
           <div class="player single">
-            <div class="main">
-              <div class="stage empty"><p data-i18n="sk.empty">Portfolio videos for this category will appear here.</p></div>
-              <div class="hows"></div>
-            </div>
+              <div class="main">
+                <div class="stage paused">
+                  <video controls playsinline preload="metadata" poster="assets/img/cutscenes/descent-to-labyrinth.jpg" src="assets/video/cutscenes/descent-to-labyrinth.mp4"></video>
+                  <button class="bigplay" type="button" aria-label="Play"><svg viewBox="0.6 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a.6.6 0 0 0 .9.5l11-6.8a.6.6 0 0 0 0-1l-11-6.8a.6.6 0 0 0-.9.5z"/></svg></button>
+                </div>
+                <div class="hows">
+                  <div class="how">
+                    <span class="how-k" data-i18n="md.how">How I made it</span>
+                    <h3 data-i18n="cs1.title">Descent to the Labyrinth</h3>
+                  </div>
+                  <div class="how" hidden>
+                    <span class="how-k" data-i18n="md.how">How I made it</span>
+                    <h3 data-i18n="cs2.title">Submarine: Enter the City</h3>
+                  </div>
+                </div>
+              </div>
+              <div class="side">
+                <ol class="playlist">
+                  <li><button class="clip active" type="button" data-src="assets/video/cutscenes/descent-to-labyrinth.mp4" data-poster="assets/img/cutscenes/descent-to-labyrinth.jpg">
+                    <img src="assets/img/cutscenes/descent-to-labyrinth-thumb.jpg" alt="" width="320" height="180" loading="lazy">
+                    <span class="meta"><strong data-i18n="cs1.short">Descent to the Labyrinth</strong></span>
+                  </button></li>
+                  <li><button class="clip" type="button" data-src="assets/video/cutscenes/submarine-enter-city.mp4" data-poster="assets/img/cutscenes/submarine-enter-city.jpg">
+                    <img src="assets/img/cutscenes/submarine-enter-city-thumb.jpg" alt="" width="320" height="180" loading="lazy">
+                    <span class="meta"><strong data-i18n="cs2.short">Submarine: Enter the City</strong></span>
+                  </button></li>
+                </ol>
+              </div>
           </div>
         </div></div></div>
       </div>
@@ -579,7 +603,7 @@
     <span data-i18n="footer.end">// END OF TRANSMISSION</span>
   </footer>
 
-  <script src="js/i18n.js?v=20261228u"></script>
-  <script src="js/main.js?v=20261228u"></script>
+  <script src="js/i18n.js?v=20261228v"></script>
+  <script src="js/main.js?v=20261228v"></script>
 </body>
 </html>
