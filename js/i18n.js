@@ -37,7 +37,7 @@ const TRANSLATIONS = {
     "md1.text": "Одна з моїх перших робіт. Після цього ролика мені запропонували посаду моушн-дизайнера.",
     "nav.about": "Про мене", "nav.skills": "Навички", "nav.results": "Результати", "nav.experience": "Досвід", "nav.contact": "Контакти",
     "hero.tag": "// ПРОФІЛЬ ЗАВАНТАЖЕНО · ПОНАД 10 РОКІВ У МОБІЛЬНИХ ІГРАХ",
-    "hero.role": "Unity-розробник · VFX і анімації",
+    "hero.role": "Unity-розробник · VFX і анімація",
     "hero.pitch": "Можу провести гру від ідеї до релізу: поставити кожну сцену, ракурс і екшн-момент як у голлівудському фільмі та продумати кожну подію так, щоб грати було цікаво, як у <a href=\"https://dennycat.github.io/space-zone-game/\" target=\"_blank\" rel=\"noopener\">SPACE ZONE</a>.",
     "hero.sub": "50+ проєктів, серед них ігри за ліцензіями: Hello Kitty, Леді Баг, «Маша і Ведмідь», «Три Коти», Лунтік, «Влад і Нікіта», «Барбоскіни», Гіппа та інші.",
     "hero.skills": "Мої навички", "hero.contact": "Зв’язатися",
@@ -187,7 +187,7 @@ const TRANSLATIONS = {
   const base = document.title;
   const titles = {
     en: base,
-    uk: 'Denys Kitsa — Unity-розробник · VFX і анімації',
+    uk: 'Denys Kitsa — Unity-розробник · VFX і анімація',
     pl: 'Denys Kitsa — Unity Developer · VFX i animacje'
   };
   const buttons = document.querySelectorAll('#lang button');
