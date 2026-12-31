@@ -591,6 +591,6 @@ blockquote {
 
 /* Specialty line under the role */
 .hero-text .role { margin-bottom: 8px; }
-.hero-text .spec { font: 500 clamp(11px, 1.1vw, 13px)/1.55 var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; color: #ffffff; margin: 0 0 22px; text-shadow: 0 1px 10px rgba(3, 6, 14, 0.95), 0 0 3px rgba(3, 6, 14, 0.9); }
-.nav .brand small.spec { font-size: 8.5px; letter-spacing: 0.1em; color: #f4f7ff; }
+.hero-text .spec { font: 700 clamp(12px, 1.2vw, 14px)/1.55 var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; color: #ffffff; margin: 0 0 22px; text-shadow: 0 0 12px rgba(255, 255, 255, 0.35), 0 1px 10px rgba(3, 6, 14, 0.95); }
+.nav .brand small.spec { font-size: 9px; font-weight: 700; letter-spacing: 0.1em; color: #ffffff; }
 @media (max-width: 600px) { .hero-text .role { margin-bottom: 6px; } .hero-text .spec { margin: 0 0 14px; letter-spacing: 0.04em; } .nav .brand small.spec { display: none; } }
