@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;500;700;900&family=IBM+Plex+Mono:wght@400&family=Orbitron:wght@500;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261231a">
+  <link rel="stylesheet" href="css/style.css?v=20261231b">
 </head>
 <body>
   <div class="city" aria-hidden="true"></div>
@@ -455,11 +455,15 @@
           <div class="player">
             <div class="main">
               <div class="stage paused">
-                <video controls playsinline preload="metadata" poster="assets/img/vfx/revive-effect.jpg" src="assets/video/vfx/revive-effect.mp4"></video>
+                <video controls playsinline preload="metadata" poster="assets/img/vfx/vfx-showreel.jpg" src="assets/video/vfx/vfx-showreel.mp4"></video>
                 <button class="bigplay" type="button" aria-label="Play"><svg viewBox="0.6 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a.6.6 0 0 0 .9.5l11-6.8a.6.6 0 0 0 0-1l-11-6.8a.6.6 0 0 0-.9.5z"/></svg></button>
               </div>
               <div class="hows">
                 <div class="how">
+                  <span class="how-k" data-i18n="md.how">How I made it</span>
+                  <h3 data-i18n="vf0.title">VFX showreel</h3>
+                </div>
+                <div class="how" hidden>
                   <span class="how-k" data-i18n="md.how">How I made it</span>
                   <h3 data-i18n="vf4.title">Revive Effect: shader VFX</h3>
                 </div>
@@ -471,7 +475,11 @@
             </div>
             <div class="side">
               <ol class="playlist">
-                <li><button class="clip active" type="button" data-src="assets/video/vfx/revive-effect.mp4" data-poster="assets/img/vfx/revive-effect.jpg">
+                <li><button class="clip active" type="button" data-src="assets/video/vfx/vfx-showreel.mp4" data-poster="assets/img/vfx/vfx-showreel.jpg">
+                  <img src="assets/img/vfx/vfx-showreel-thumb.jpg" alt="" width="320" height="180" loading="lazy">
+                  <span class="meta"><strong data-i18n="vf0.short">VFX showreel</strong></span>
+                </button></li>
+                <li><button class="clip" type="button" data-src="assets/video/vfx/revive-effect.mp4" data-poster="assets/img/vfx/revive-effect.jpg">
                   <img src="assets/img/vfx/revive-effect-thumb.jpg" alt="" width="320" height="180" loading="lazy">
                   <span class="meta"><strong data-i18n="vf4.short">Revive Effect: shader VFX</strong></span>
                 </button></li>
@@ -889,7 +897,7 @@
     <span data-i18n="footer.end">// END OF TRANSMISSION</span>
   </footer>
 
-  <script src="js/i18n.js?v=20261231a"></script>
-  <script src="js/main.js?v=20261231a"></script>
+  <script src="js/i18n.js?v=20261231b"></script>
+  <script src="js/main.js?v=20261231b"></script>
 </body>
 </html>
